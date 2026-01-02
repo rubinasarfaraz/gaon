@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 const Page = () => {
   return (
@@ -9,8 +9,8 @@ const Page = () => {
         {/* Image Section */}
         <div className="md:w-1/2 flex justify-center p-6">
           <img
-            src="/sarah-dayan.jpg"
-            alt="Sarah Dayan"
+            src="/coding.jpg"
+            alt="Profile"
             className="w-40 h-40 md:w-56 md:h-56 object-cover rounded-full md:rounded-xl border-4 border-sky-400"
           />
         </div>
@@ -18,24 +18,26 @@ const Page = () => {
         {/* Text Section */}
         <div className="md:w-1/2 p-8 text-center space-y-4">
           <p className="text-lg md:text-xl font-medium text-gray-700">
-            “Tailwind CSS is the only framework that I've seen scale
-            on large teams. It’s easy to customize, adapts to any design,
-            and the build size is tiny.”
+            I am a passionate AI learner and Frontend Developer who loves
+            building modern, responsive, and intelligent web applications.
+            I use <span className="font-semibold text-sky-600">Tailwind CSS</span> to
+            create clean UI designs and <span className="font-semibold text-sky-600">AI tools</span> 
+            to enhance performance and user experience.
           </p>
 
           <div>
             <h3 className="text-xl font-bold text-sky-600">
-              Sarah Dayan
+              Rubina Sarfaraz
             </h3>
             <p className="text-gray-500">
-              Staff Engineer, Algolia
+              AI Student & Frontend Developer
             </p>
           </div>
         </div>
 
       </figure>
     </div>
-  )
-}
+  );
+};
 
-export default Page
+export default Page;
